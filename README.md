@@ -1,4 +1,4 @@
-# crane_plus for AI Robot Book (Kodansha, in Japanese)
+# crane_plus for AI Robot Book
 
 The endtip model is modified for the book.
 
